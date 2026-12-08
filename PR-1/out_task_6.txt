@@ -1,0 +1,3 @@
+Model           Accuracy  Precision   Recall     F1 CV-acc(10)
+SVM (rbf)        100.00%    100.00%  100.00% 100.00%     99.75%
+Naive Bayes      100.00%    100.00%  100.00% 100.00%     99.75%
